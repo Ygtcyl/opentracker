@@ -49,3 +49,40 @@ As requested, activities with planned target dates before 2 December 2026 are ma
 - Target hardware runs without excessive CPU/GPU/memory use.
 
 See the source charter and schedule PDFs in `docs/source/` for full scope, estimates, risks, and methodology.
+## Gantt chart
+
+```mermaid
+gantt
+title OpenTracker schedule (2026)
+dateFormat YYYY-MM-DD
+axisFormat %d %b
+
+section Initiation
+A Project charter — Yiğit Çaylı :done, a, 2026-10-16, 5d
+D Project plan — Yiğit Çaylı :done, d, 2026-10-16, 19d
+
+section Sprint 1 — 21 Oct to 3 Nov
+B Environment setup & ML study — Civancan Akta :done, b, 2026-10-21, 14d
+C Practice prototype & review — Harun İlker Kaya :done, c, 2026-10-21, 14d
+
+section Sprint 2 — 4 to 20 Nov
+E Item catalog & dataset — Civancan Akta :done, e, 2026-11-04, 17d
+
+section Sprint 3 — 23 Nov to 8 Dec
+F Annotation & split — Mert Ali Maden :active, f, 2026-11-23, 16d
+G Database, back-end & receipt bridge — Mert Önder :active, g, 2026-11-23, 16d
+H YOLO training & classifier — Civancan Akta, Harun İlker Kaya :active, h, 2026-11-23, 16d
+I Integration & testing — Mert Ali Maden :active, i, 2026-11-23, 16d
+
+section Sprint 4 — 9 to 24 Dec
+J Conflict resolution & unknown items — Harun İlker Kaya :j, 2026-12-09, 16d
+K Resource optimization — Mert Ali Maden :k, 2026-12-09, 16d
+L Public test preparation — Yiğit Çaylı, Mert Ali Maden :l, 2026-12-09, 16d
+M Public test — Mert Ali Maden :m, 2026-12-09, 16d
+N Final report & presentation — Yiğit Çaylı :n, 2026-12-09, 17d
+
+section All sprints
+Scrum meetings — all five team members :active, scrum, 2026-10-16, 70d
+```
+
+This calendar view uses the sprint date ranges in the source plan. The issue cards and Project date fields retain each activity's planned start and target dates.
