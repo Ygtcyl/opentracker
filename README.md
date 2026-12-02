@@ -5,6 +5,7 @@ OpenTracker is a student project for camera-based grocery recognition, including
 ## Project workspace
 
 - **GitHub Project:** [OpenTracker Project Plan](https://github.com/users/Ygtcyl/projects/1)
+- **Gantt/Roadmap preview:** [Open timeline](https://github.com/users/Ygtcyl/projects/1/views/1?layout=roadmap)
 - **Plan and ownership:** [docs/project-plan.md](docs/project-plan.md)
 - **Source documents:** [Project Charter](docs/source/Project_Chart.pdf) · [Project Plan](docs/source/OpenTracker_Project_Plan.pdf)
 
